@@ -67,7 +67,8 @@ vérifié.
 
 ## Soutenir
 
-XPackager est **gratuit**. Un don encourage la suite si l'outil vous rend service —
+XPackager est **gratuit**, et le reste : rien n'est verrouillé, il n'y a pas de version
+d'essai ni de fonction réservée. Un don encourage la suite si l'outil vous rend service —
 10, 20 ou 50 €, ou le montant de votre choix.
 
 [![Faire un don avec PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=J5GEC6T9ZX2XE)
@@ -78,6 +79,17 @@ Ou en scannant ce code :
 
 Le bouton se trouve aussi dans l'application : **À propos de XPackager**, et dans le menu
 **Aide ▸ Faire un don…**
+
+### Ce qu'un don vous donne
+
+Une **licence à votre nom**, envoyée par courriel sous la forme d'un document
+`.xpacklicence`. Un double-clic suffit : XPackager le reconnaît, l'enregistre et vous
+remercie par votre nom. **Réglages ▸ Licence** en affiche l'état, et réinstalle au besoin
+un document que vous auriez rangé ailleurs.
+
+Elle n'ouvre aucune fonction, puisque aucune n'était fermée. Ce qu'elle change : votre nom
+dans **À propos**, et le journal de construction qui n'ajoute plus sa ligne de rappel après
+une construction réussie — le seul rappel de toute l'application.
 
 ## Avec quoi c'est fait
 

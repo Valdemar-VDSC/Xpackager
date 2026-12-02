@@ -2,6 +2,44 @@
 
 # Changelog
 
+## 1.6.0
+
+### A licence for those who support it
+
+XPackager stays donationware: everything works without giving anything, and nothing is
+locked. A donation now comes with a **licence in your name**, delivered as an
+`.xpacklicence` document sent by email. A double-click is all it takes: XPackager recognises
+it, registers it and thanks you by name. **Settings ▸ Licence** shows the state, reinstalls a
+document you have filed away, and turns the donate button into **Support again…**
+
+Once the licence is registered, the build log no longer adds its reminder line — the only
+reminder in the whole application, and it only ever appeared after a successful build. No
+feature opens up for it, because none was closed.
+
+Refusals explain themselves: a document meant for another application gets named, and a
+document damaged on the way — by an email that rewrote it — says so too.
+
+### Follow a copy already installed
+
+Each component decides whether its install location is honoured. Off — the default — the
+package installs where you said. On, the Installer looks for the same bundle identifier
+elsewhere on the disk and installs over the copy it finds: handy for updating an application
+the user has filed away somewhere else, baffling when you are trying out your own installer
+and a working copy is sitting in the build folder.
+
+This is Apple's `BundleIsRelocatable` key. XPackager writes it **in every case**, even when
+the value asked for is the one `pkgbuild` would have taken by itself: that default has
+changed along the way, and without the plist the same project would give two different
+packages depending on the machine that built it. Projects from before this version keep
+their behaviour.
+
+### Quitting without a pointless question
+
+Opening XPackager and then quitting no longer asks you to save. An empty document is not a
+modified one: it is the first thing you type that marks the project. A project pre-filled
+from a template is still protected — its contents did not come from the keyboard, but they
+would be lost without a word.
+
 ## 1.5.0
 
 ### Packages a third smaller

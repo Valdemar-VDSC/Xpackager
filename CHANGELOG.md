@@ -2,6 +2,45 @@
 
 # Journal des versions
 
+## 1.6.0
+
+### Une licence pour qui soutient
+
+XPackager reste un donationware : tout fonctionne sans rien donner, et rien n'est verrouillé.
+Un don donne désormais une **licence à votre nom**, remise sous la forme d'un document
+`.xpacklicence` envoyé par courriel. Un double-clic suffit : XPackager le reconnaît,
+l'enregistre et vous remercie par votre nom. **Réglages ▸ Licence** affiche l'état, réinstalle
+un document rangé ailleurs, et remplace le bouton de don par **Soutenir à nouveau…**
+
+Une fois la licence enregistrée, le journal de construction n'ajoute plus sa ligne de rappel —
+le seul rappel de toute l'application, et il n'apparaissait qu'après une construction réussie.
+Aucune fonction ne s'ouvre pour autant, parce qu'aucune n'était fermée.
+
+Les refus s'expliquent : un document destiné à une autre application se voit nommer, et un
+document abîmé en chemin — par un courriel qui l'a réécrit — le dit aussi.
+
+### Suivre une copie déjà installée
+
+Chaque composant décide si son emplacement d'installation est tenu. Désactivé — le choix par
+défaut — le paquet installe là où vous l'avez dit. Activé, l'installateur cherche le même
+identifiant de paquet ailleurs sur le disque et installe par-dessus la copie qu'il trouve :
+commode pour mettre à jour une application que l'utilisateur a rangée ailleurs, déroutant
+quand on essaie son propre installateur et qu'une copie de travail traîne dans le dossier de
+construction.
+
+C'est la clé `BundleIsRelocatable` d'Apple. XPackager l'écrit **dans tous les cas**, même
+quand la valeur demandée est celle que `pkgbuild` aurait prise seul : cette valeur par défaut
+a changé en cours de route, et sans le plist le même projet donnerait deux paquets différents
+selon la machine qui l'a construit. Les projets d'avant cette version gardent leur
+comportement.
+
+### Quitter sans question inutile
+
+Ouvrir XPackager puis le quitter ne demande plus d'enregistrer. Un document vide n'est pas un
+document modifié : c'est la première saisie qui marque le projet. Un projet prérempli depuis
+un modèle, lui, reste protégé — son contenu ne vient pas du clavier, mais il serait perdu
+sans un mot.
+
 ## 1.5.0
 
 ### Des paquets plus légers d'un tiers

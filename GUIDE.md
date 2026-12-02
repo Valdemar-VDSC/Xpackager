@@ -60,6 +60,40 @@ rien à nettoyer après l'installation.
 La recherche se fait aussi au démarrage, en silence : rien ne s'affiche quand vous êtes à
 jour. La case **Rechercher les mises à jour au démarrage**, au bas de la fenêtre, la coupe.
 
+### Soutenir, et enregistrer sa licence
+
+XPackager est un **donationware**. Tout fonctionne sans rien donner : pas de version
+d'essai, pas de fonction verrouillée, pas de compte à rebours. Un don lui donne une suite,
+et vous donne une licence à votre nom.
+
+Le bouton est dans **XPackager ▸ À propos de XPackager** et dans **Aide ▸ Faire un don…**.
+Après un don, vous recevez par courriel un document `.xpacklicence`. Double-cliquez-le :
+XPackager le reconnaît, l'enregistre et vous remercie par votre nom. Si vous l'avez rangé
+ailleurs et préférez ne pas le rechercher dans le Finder, **XPackager ▸ Réglages ▸ Licence**
+a un bouton **Installer un fichier de licence…** qui fait la même chose.
+
+Ce que la licence change, une fois enregistrée :
+
+- **À propos** affiche « Merci *votre nom*. Votre licence est enregistrée. », et son bouton
+  devient **Soutenir à nouveau…**
+- Le **journal de construction** n'ajoute plus sa ligne de rappel après une construction
+  réussie. C'était le seul rappel de toute l'application.
+- **Réglages ▸ Licence** affiche le nom sous lequel XPackager est enregistré.
+
+Ce qu'elle ne change pas : le reste. Aucune fonction ne s'ouvre, parce qu'aucune n'était
+fermée.
+
+Gardez le document. La licence est conservée dans les réglages de XPackager, sur cet
+ordinateur ; le document, lui, sert à la réinstaller sur une autre machine ou après avoir
+effacé les réglages. Il ne contient rien de secret — votre nom, la clé qui le signe, et le
+nom du produit auquel elle vaut — et c'est voulu : ce n'est pas un coffre, c'est un porteur.
+
+Les refus s'expliquent. Un document destiné à une autre application le dit, un document
+abîmé en chemin — par un courriel qui l'a réécrit, par exemple — le dit aussi. Une clé
+couvre une version majeure et toutes ses mises à jour ; si XPackager passait un jour à une
+majeure que la vôtre ne couvre pas, l'application se retrouverait non enregistrée, et
+réinstaller le document dirait pourquoi.
+
 ---
 
 ## 2. Les outils d'Apple
@@ -258,6 +292,16 @@ Un composant, c'est un choix proposé à l'installation, et un emplacement.
 
 L'identifiant suit la convention inverse du nom de domaine et doit rester **stable d'une
 version à l'autre** : c'est lui qui permet à macOS de reconnaître une mise à jour.
+
+**Suivre une copie déjà installée** décide si l'emplacement ci-dessus est tenu. Désactivé —
+le choix par défaut — le paquet installe là où vous l'avez dit. Activé, l'installateur
+cherche le même identifiant de paquet ailleurs sur le disque et installe par-dessus la copie
+qu'il trouve : commode pour mettre à jour une application que l'utilisateur a rangée
+ailleurs, déroutant quand on essaie son propre installateur et qu'une copie de travail traîne
+dans le dossier de construction. C'est la clé `BundleIsRelocatable` d'Apple. XPackager
+l'écrit dans tous les cas, de sorte que le paquet se comporte de la même façon quelle que
+soit la version de macOS qui l'a construit — la valeur que `pkgbuild` prenait sans qu'on lui
+dise rien a changé en cours de route.
 
 En dessous, la zone de contenu : **glissez votre `.app` depuis le Finder**. Une application
 est copiée telle quelle ; un dossier est importé avec toute son arborescence. Sélectionnez un

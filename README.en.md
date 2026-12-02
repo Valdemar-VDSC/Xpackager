@@ -63,7 +63,8 @@ profile, then a complete worked example up to the verified package.
 
 ## Support the project
 
-XPackager is **free**. A donation encourages what comes next if the tool serves you well —
+XPackager is **free**, and stays that way: nothing is locked, there is no trial version and
+no reserved feature. A donation encourages what comes next if the tool serves you well —
 €10, €20 or €50, or whatever you choose.
 
 [![Donate with PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=J5GEC6T9ZX2XE)
@@ -74,6 +75,16 @@ Or by scanning this code:
 
 The button is in the application too: **About XPackager**, and in the **Help ▸ Donate…**
 menu.
+
+### What a donation gives you
+
+A **licence in your name**, sent by email as an `.xpacklicence` document. A double-click is
+all it takes: XPackager recognises it, registers it and thanks you by name. **Settings ▸
+Licence** shows its state, and reinstalls a document you have filed away somewhere else.
+
+It opens no feature, since none was closed. What it changes: your name in **About**, and a
+build log that no longer adds its reminder line after a successful build — the only reminder
+in the whole application.
 
 ## What it is made with
 

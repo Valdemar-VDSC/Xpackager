@@ -61,6 +61,39 @@ so there is nothing to clear after installing.
 The check also runs at startup, silently: nothing appears when you are up to date. The
 **Check for updates at startup** box at the bottom of the window turns it off.
 
+### Supporting the project, and registering your licence
+
+XPackager is **donationware**. Everything works without giving anything: no trial version,
+no locked feature, no countdown. A donation gives it a future, and gives you a licence in
+your name.
+
+The button is in **XPackager ▸ About XPackager** and in **Help ▸ Donate…**. After a
+donation you receive an `.xpacklicence` document by email. Double-click it: XPackager
+recognises it, registers it and thanks you by name. If you have filed it away and would
+rather not hunt for it in the Finder, **XPackager ▸ Settings ▸ Licence** has an **Install a
+licence file…** button that does the same thing.
+
+What the licence changes, once registered:
+
+- **About** shows "Thank you *your name*. Your licence is registered.", and its button
+  becomes **Support again…**
+- The **build log** no longer adds its reminder line after a successful build. It was the
+  only reminder in the whole application.
+- **Settings ▸ Licence** shows the name XPackager is registered to.
+
+What it does not change: everything else. No feature opens up, because none was closed.
+
+Keep the document. The licence is stored in XPackager's settings, on this computer; the
+document is what reinstalls it on another machine, or after clearing the settings. It holds
+nothing secret — your name, the key that signs it, and the name of the product it is good
+for — and that is deliberate: it is not a vault, it is a carrier.
+
+Refusals explain themselves. A document meant for another application says so, and a
+document damaged on the way — by an email that rewrote it, say — says so too. A key covers
+one major version and all its updates; if XPackager ever moved to a major that yours does
+not cover, the application would simply show as unregistered, and reinstalling the document
+would say why.
+
 ---
 
 ## 2. Apple's tools
@@ -257,6 +290,15 @@ A component is a choice offered at install time, and a location.
 
 The identifier follows the reverse domain name convention and must stay **stable from one
 version to the next**: that is what lets macOS recognise an update.
+
+**Follow a copy already installed** decides whether the location above is honoured. Off —
+the default — the package installs where you said. On, the Installer looks for the same
+bundle identifier elsewhere on the disk and installs over the copy it finds: handy for
+updating an application the user has filed away somewhere else, baffling when you are trying
+out your own installer and a working copy is sitting in the build folder. This is Apple's
+`BundleIsRelocatable` key. XPackager writes it in every case, so the package behaves the same
+whichever version of macOS built it — the value `pkgbuild` took when left to itself has
+changed along the way.
 
 Below it, the payload area: **drag your `.app` in from the Finder**. An application is
 copied as is; a folder is imported with its whole tree. Select an item to adjust its
